@@ -1,0 +1,101 @@
+(.venv) PS C:\Users\Madison\OneDrive - Concordia University, St. Paul\CST 650\Week 7\Assignment\BrightPath_Learning> k6 run tests/load_test.js
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: tests/load_test.js
+        output: -
+
+     scenarios: (100.00%) 3 scenarios, 210 max VUs, 1m30s max duration (incl. graceful stop):
+              * inference_traffic: 10.00 iterations/s for 1m0s (maxVUs: 20-60, exec: testInference, gracefulStop: 30s)
+              * profile_traffic: 20.00 iterations/s for 1m0s (maxVUs: 15-50, exec: testProfile, gracefulStop: 30s)
+              * recommendation_traffic: 20.00 iterations/s for 1m0s (maxVUs: 40-100, exec: testRecommendation, gracefulStop: 30s)
+
+INFO[0000] BrightPath mock health check passed.          source=console
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    inference_latency
+    ✓ 'p(95)<=800' p(95)=646.36ms
+
+    inference_timely
+    ✓ 'rate>=0.95' rate=100.00%
+
+    profile_latency
+    ✓ 'p(95)<=300' p(95)=299.65ms
+
+    profile_success
+    ✓ 'rate>=0.999' rate=100.00%
+
+    profile_timely
+    ✓ 'rate>=0.95' rate=95.08%
+
+    recommendation_latency
+    ✓ 'p(95)<=1200' p(95)=936.02ms
+
+    recommendation_success
+    ✓ 'rate>=0.999' rate=100.00%
+
+    recommendation_timely
+    ✓ 'rate>=0.95' rate=100.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 6004   98.573927/s
+    checks_succeeded...: 99.01% 5945 out of 6004
+    checks_failed......: 0.98%  59 out of 6004
+
+    ✓ profile response is valid
+    ✗ profile completes within 300 ms
+      ↳  95% — ✓ 1141 / ✗ 59
+    ✓ inference response is valid
+    ✓ inference completes within 800 ms
+    ✓ recommendation response is valid
+    ✓ recommendation completes within 1200 ms
+
+    CUSTOM
+    inference_latency..............: avg=554.44ms min=507.76ms med=537.41ms max=747.8ms  p(90)=617.61ms p(95)=646.36ms p(99)=702.13ms
+    inference_success..............: 100.00% 601 out of 601
+    inference_timely...............: 100.00% 601 out of 601
+    profile_latency................: avg=205.5ms  min=156.01ms med=189.93ms max=370.22ms p(90)=271.29ms p(95)=299.65ms p(99)=337.34ms
+    profile_success................: 100.00% 1200 out of 1200
+    profile_timely.................: 95.08%  1141 out of 1200
+    recommendation_latency.........: avg=843.97ms min=772.56ms med=831.84ms max=1.09s    p(90)=908.4ms  p(95)=936.02ms p(99)=987.46ms
+    recommendation_success.........: 100.00% 1201 out of 1201
+    recommendation_timely..........: 100.00% 1201 out of 1201
+
+    HTTP
+    http_req_duration..............: avg=530.61ms min=3.13ms   med=537.41ms max=1.09s    p(90)=860.26ms p(95)=897.72ms p(99)=957.13ms
+      { expected_response:true }...: avg=530.61ms min=3.13ms   med=537.41ms max=1.09s    p(90)=860.26ms p(95)=897.72ms p(99)=957.13ms
+    http_req_failed................: 0.00%   0 out of 3003
+    http_reqs......................: 3003    49.303381/s
+    EXECUTION
+    dropped_iterations.............: 0       0/s
+    iteration_duration.............: avg=534.97ms min=158.12ms med=541.1ms  max=1.09s    p(90)=865.51ms p(95)=903.14ms p(99)=967.66ms
+    iterations.....................: 3002    49.286963/s
+    vus............................: 31      min=25           max=32
+    vus_max........................: 75      min=75           max=75
+
+    NETWORK
+    data_received..................: 1.0 MB  17 kB/s
+    data_sent......................: 241 kB  4.0 kB/s
+
+
+
+
+running (1m00.9s), 000/075 VUs, 3002 complete and 0 interrupted iterations
+inference_traffic      ✓ [======================================] 00/20 VUs    1m0s  10.00 iters/s
+profile_traffic        ✓ [======================================] 00/15 VUs    1m0s  20.00 iters/s
+recommendation_traffic ✓ [======================================] 000/040 VUs  1m0s  20.00 iters/s
+(.venv) PS C:\Users\Madison\OneDrive - Concordia University, St. Paul\CST 650\Week 7\Assignment\BrightPath_Learning> $LASTEXITCODE
+0
