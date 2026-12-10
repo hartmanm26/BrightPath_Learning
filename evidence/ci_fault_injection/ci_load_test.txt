@@ -1,0 +1,409 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: tests/load_test.js
+        output: -
+
+     scenarios: (100.00%) 3 scenarios, 280 max VUs, 1m30s max duration (incl. graceful stop):
+              * inference_traffic: 10.00 iterations/s for 1m0s (maxVUs: 30-80, exec: testInference, gracefulStop: 30s)
+              * profile_traffic: 20.00 iterations/s for 1m0s (maxVUs: 40-80, exec: testProfile, gracefulStop: 30s)
+              * recommendation_traffic: 20.00 iterations/s for 1m0s (maxVUs: 60-120, exec: testRecommendation, gracefulStop: 30s)
+
+time="2026-12-10T14:21:36Z" level=info msg="BrightPath mock health check passed." source=console
+
+running (0m00.9s), 032/130 VUs, 16 complete and 0 interrupted iterations
+inference_traffic        [   2% ] 10/30 VUs    0m00.9s/1m0s  10.00 iters/s
+profile_traffic          [   2% ] 03/40 VUs    0m00.9s/1m0s  20.00 iters/s
+recommendation_traffic   [   2% ] 019/060 VUs  0m00.9s/1m0s  20.00 iters/s
+
+running (0m01.9s), 047/130 VUs, 51 complete and 0 interrupted iterations
+inference_traffic        [   3% ] 13/30 VUs    0m01.9s/1m0s  10.00 iters/s
+profile_traffic          [   3% ] 03/40 VUs    0m01.9s/1m0s  20.00 iters/s
+recommendation_traffic   [   3% ] 031/060 VUs  0m01.9s/1m0s  20.00 iters/s
+
+running (0m02.9s), 047/130 VUs, 101 complete and 0 interrupted iterations
+inference_traffic        [   5% ] 13/30 VUs    0m02.9s/1m0s  10.00 iters/s
+profile_traffic          [   5% ] 03/40 VUs    0m02.9s/1m0s  20.00 iters/s
+recommendation_traffic   [   5% ] 031/060 VUs  0m02.9s/1m0s  20.00 iters/s
+
+running (0m03.9s), 047/130 VUs, 151 complete and 0 interrupted iterations
+inference_traffic        [   7% ] 13/30 VUs    0m03.9s/1m0s  10.00 iters/s
+profile_traffic          [   7% ] 03/40 VUs    0m03.9s/1m0s  20.00 iters/s
+recommendation_traffic   [   7% ] 031/060 VUs  0m03.9s/1m0s  20.00 iters/s
+
+running (0m04.9s), 048/130 VUs, 200 complete and 0 interrupted iterations
+inference_traffic        [   8% ] 13/30 VUs    0m04.9s/1m0s  10.00 iters/s
+profile_traffic          [   8% ] 03/40 VUs    0m04.9s/1m0s  20.00 iters/s
+recommendation_traffic   [   8% ] 032/060 VUs  0m04.9s/1m0s  20.00 iters/s
+
+running (0m05.9s), 047/130 VUs, 251 complete and 0 interrupted iterations
+inference_traffic        [  10% ] 13/30 VUs    0m05.9s/1m0s  10.00 iters/s
+profile_traffic          [  10% ] 03/40 VUs    0m05.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  10% ] 031/060 VUs  0m05.9s/1m0s  20.00 iters/s
+
+running (0m06.9s), 047/130 VUs, 301 complete and 0 interrupted iterations
+inference_traffic        [  12% ] 13/30 VUs    0m06.9s/1m0s  10.00 iters/s
+profile_traffic          [  12% ] 03/40 VUs    0m06.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  12% ] 031/060 VUs  0m06.9s/1m0s  20.00 iters/s
+
+running (0m07.9s), 048/130 VUs, 350 complete and 0 interrupted iterations
+inference_traffic        [  13% ] 13/30 VUs    0m07.9s/1m0s  10.00 iters/s
+profile_traffic          [  13% ] 03/40 VUs    0m07.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  13% ] 032/060 VUs  0m07.9s/1m0s  20.00 iters/s
+
+running (0m08.9s), 047/130 VUs, 401 complete and 0 interrupted iterations
+inference_traffic        [  15% ] 13/30 VUs    0m08.9s/1m0s  10.00 iters/s
+profile_traffic          [  15% ] 03/40 VUs    0m08.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  15% ] 031/060 VUs  0m08.9s/1m0s  20.00 iters/s
+
+running (0m09.9s), 047/130 VUs, 451 complete and 0 interrupted iterations
+inference_traffic        [  17% ] 13/30 VUs    0m09.9s/1m0s  10.00 iters/s
+profile_traffic          [  17% ] 03/40 VUs    0m09.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  17% ] 031/060 VUs  0m09.9s/1m0s  20.00 iters/s
+
+running (0m10.9s), 047/130 VUs, 501 complete and 0 interrupted iterations
+inference_traffic        [  18% ] 13/30 VUs    0m10.9s/1m0s  10.00 iters/s
+profile_traffic          [  18% ] 03/40 VUs    0m10.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  18% ] 031/060 VUs  0m10.9s/1m0s  20.00 iters/s
+
+running (0m11.9s), 048/130 VUs, 550 complete and 0 interrupted iterations
+inference_traffic        [  20% ] 13/30 VUs    0m11.9s/1m0s  10.00 iters/s
+profile_traffic          [  20% ] 03/40 VUs    0m11.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  20% ] 032/060 VUs  0m11.9s/1m0s  20.00 iters/s
+
+running (0m12.9s), 048/130 VUs, 600 complete and 0 interrupted iterations
+inference_traffic        [  22% ] 13/30 VUs    0m12.9s/1m0s  10.00 iters/s
+profile_traffic          [  22% ] 03/40 VUs    0m12.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  22% ] 032/060 VUs  0m12.9s/1m0s  20.00 iters/s
+
+running (0m13.9s), 047/130 VUs, 651 complete and 0 interrupted iterations
+inference_traffic        [  23% ] 13/30 VUs    0m13.9s/1m0s  10.00 iters/s
+profile_traffic          [  23% ] 03/40 VUs    0m13.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  23% ] 031/060 VUs  0m13.9s/1m0s  20.00 iters/s
+
+running (0m14.9s), 047/130 VUs, 701 complete and 0 interrupted iterations
+inference_traffic        [  25% ] 13/30 VUs    0m14.9s/1m0s  10.00 iters/s
+profile_traffic          [  25% ] 03/40 VUs    0m14.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  25% ] 031/060 VUs  0m14.9s/1m0s  20.00 iters/s
+
+running (0m15.9s), 047/130 VUs, 751 complete and 0 interrupted iterations
+inference_traffic        [  27% ] 13/30 VUs    0m15.9s/1m0s  10.00 iters/s
+profile_traffic          [  27% ] 03/40 VUs    0m15.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  27% ] 031/060 VUs  0m15.9s/1m0s  20.00 iters/s
+
+running (0m16.9s), 048/130 VUs, 800 complete and 0 interrupted iterations
+inference_traffic        [  28% ] 13/30 VUs    0m16.9s/1m0s  10.00 iters/s
+profile_traffic          [  28% ] 03/40 VUs    0m16.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  28% ] 032/060 VUs  0m16.9s/1m0s  20.00 iters/s
+
+running (0m17.9s), 047/130 VUs, 851 complete and 0 interrupted iterations
+inference_traffic        [  30% ] 13/30 VUs    0m17.9s/1m0s  10.00 iters/s
+profile_traffic          [  30% ] 03/40 VUs    0m17.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  30% ] 031/060 VUs  0m17.9s/1m0s  20.00 iters/s
+
+running (0m18.9s), 047/130 VUs, 901 complete and 0 interrupted iterations
+inference_traffic        [  32% ] 13/30 VUs    0m18.9s/1m0s  10.00 iters/s
+profile_traffic          [  32% ] 03/40 VUs    0m18.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  32% ] 031/060 VUs  0m18.9s/1m0s  20.00 iters/s
+
+running (0m19.9s), 048/130 VUs, 950 complete and 0 interrupted iterations
+inference_traffic        [  33% ] 13/30 VUs    0m19.9s/1m0s  10.00 iters/s
+profile_traffic          [  33% ] 03/40 VUs    0m19.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  33% ] 032/060 VUs  0m19.9s/1m0s  20.00 iters/s
+
+running (0m20.9s), 047/130 VUs, 1001 complete and 0 interrupted iterations
+inference_traffic        [  35% ] 13/30 VUs    0m20.9s/1m0s  10.00 iters/s
+profile_traffic          [  35% ] 03/40 VUs    0m20.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  35% ] 031/060 VUs  0m20.9s/1m0s  20.00 iters/s
+
+running (0m21.9s), 047/130 VUs, 1051 complete and 0 interrupted iterations
+inference_traffic        [  37% ] 13/30 VUs    0m21.9s/1m0s  10.00 iters/s
+profile_traffic          [  37% ] 03/40 VUs    0m21.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  37% ] 031/060 VUs  0m21.9s/1m0s  20.00 iters/s
+
+running (0m22.9s), 048/130 VUs, 1100 complete and 0 interrupted iterations
+inference_traffic        [  38% ] 13/30 VUs    0m22.9s/1m0s  10.00 iters/s
+profile_traffic          [  38% ] 03/40 VUs    0m22.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  38% ] 032/060 VUs  0m22.9s/1m0s  20.00 iters/s
+
+running (0m23.9s), 048/130 VUs, 1150 complete and 0 interrupted iterations
+inference_traffic        [  40% ] 13/30 VUs    0m23.9s/1m0s  10.00 iters/s
+profile_traffic          [  40% ] 03/40 VUs    0m23.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  40% ] 032/060 VUs  0m23.9s/1m0s  20.00 iters/s
+
+running (0m24.9s), 047/130 VUs, 1201 complete and 0 interrupted iterations
+inference_traffic        [  42% ] 13/30 VUs    0m24.9s/1m0s  10.00 iters/s
+profile_traffic          [  42% ] 03/40 VUs    0m24.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  42% ] 031/060 VUs  0m24.9s/1m0s  20.00 iters/s
+
+running (0m25.9s), 047/130 VUs, 1251 complete and 0 interrupted iterations
+inference_traffic        [  43% ] 13/30 VUs    0m25.9s/1m0s  10.00 iters/s
+profile_traffic          [  43% ] 03/40 VUs    0m25.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  43% ] 031/060 VUs  0m25.9s/1m0s  20.00 iters/s
+
+running (0m26.9s), 047/130 VUs, 1301 complete and 0 interrupted iterations
+inference_traffic        [  45% ] 13/30 VUs    0m26.9s/1m0s  10.00 iters/s
+profile_traffic          [  45% ] 03/40 VUs    0m26.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  45% ] 031/060 VUs  0m26.9s/1m0s  20.00 iters/s
+
+running (0m27.9s), 048/130 VUs, 1350 complete and 0 interrupted iterations
+inference_traffic        [  47% ] 13/30 VUs    0m27.9s/1m0s  10.00 iters/s
+profile_traffic          [  47% ] 03/40 VUs    0m27.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  47% ] 032/060 VUs  0m27.9s/1m0s  20.00 iters/s
+
+running (0m28.9s), 048/130 VUs, 1400 complete and 0 interrupted iterations
+inference_traffic        [  48% ] 13/30 VUs    0m28.9s/1m0s  10.00 iters/s
+profile_traffic          [  48% ] 03/40 VUs    0m28.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  48% ] 032/060 VUs  0m28.9s/1m0s  20.00 iters/s
+
+running (0m29.9s), 047/130 VUs, 1451 complete and 0 interrupted iterations
+inference_traffic        [  50% ] 13/30 VUs    0m29.9s/1m0s  10.00 iters/s
+profile_traffic          [  50% ] 03/40 VUs    0m29.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  50% ] 031/060 VUs  0m29.9s/1m0s  20.00 iters/s
+
+running (0m30.9s), 047/130 VUs, 1501 complete and 0 interrupted iterations
+inference_traffic        [  52% ] 13/30 VUs    0m30.9s/1m0s  10.00 iters/s
+profile_traffic          [  52% ] 03/40 VUs    0m30.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  52% ] 031/060 VUs  0m30.9s/1m0s  20.00 iters/s
+
+running (0m31.9s), 047/130 VUs, 1551 complete and 0 interrupted iterations
+inference_traffic        [  53% ] 13/30 VUs    0m31.9s/1m0s  10.00 iters/s
+profile_traffic          [  53% ] 03/40 VUs    0m31.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  53% ] 031/060 VUs  0m31.9s/1m0s  20.00 iters/s
+
+running (0m32.9s), 047/130 VUs, 1601 complete and 0 interrupted iterations
+inference_traffic        [  55% ] 13/30 VUs    0m32.9s/1m0s  10.00 iters/s
+profile_traffic          [  55% ] 03/40 VUs    0m32.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  55% ] 031/060 VUs  0m32.9s/1m0s  20.00 iters/s
+
+running (0m33.9s), 048/130 VUs, 1650 complete and 0 interrupted iterations
+inference_traffic        [  57% ] 13/30 VUs    0m33.9s/1m0s  10.00 iters/s
+profile_traffic          [  57% ] 03/40 VUs    0m33.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  57% ] 032/060 VUs  0m33.9s/1m0s  20.00 iters/s
+
+running (0m34.9s), 048/130 VUs, 1700 complete and 0 interrupted iterations
+inference_traffic        [  58% ] 13/30 VUs    0m34.9s/1m0s  10.00 iters/s
+profile_traffic          [  58% ] 03/40 VUs    0m34.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  58% ] 032/060 VUs  0m34.9s/1m0s  20.00 iters/s
+
+running (0m35.9s), 048/130 VUs, 1750 complete and 0 interrupted iterations
+inference_traffic        [  60% ] 13/30 VUs    0m35.9s/1m0s  10.00 iters/s
+profile_traffic          [  60% ] 03/40 VUs    0m35.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  60% ] 032/060 VUs  0m35.9s/1m0s  20.00 iters/s
+
+running (0m36.9s), 047/130 VUs, 1801 complete and 0 interrupted iterations
+inference_traffic        [  62% ] 13/30 VUs    0m36.9s/1m0s  10.00 iters/s
+profile_traffic          [  62% ] 03/40 VUs    0m36.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  62% ] 031/060 VUs  0m36.9s/1m0s  20.00 iters/s
+
+running (0m37.9s), 048/130 VUs, 1850 complete and 0 interrupted iterations
+inference_traffic        [  63% ] 13/30 VUs    0m37.9s/1m0s  10.00 iters/s
+profile_traffic          [  63% ] 03/40 VUs    0m37.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  63% ] 032/060 VUs  0m37.9s/1m0s  20.00 iters/s
+
+running (0m38.9s), 048/130 VUs, 1900 complete and 0 interrupted iterations
+inference_traffic        [  65% ] 13/30 VUs    0m38.9s/1m0s  10.00 iters/s
+profile_traffic          [  65% ] 03/40 VUs    0m38.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  65% ] 032/060 VUs  0m38.9s/1m0s  20.00 iters/s
+
+running (0m39.9s), 048/130 VUs, 1950 complete and 0 interrupted iterations
+inference_traffic        [  67% ] 13/30 VUs    0m39.9s/1m0s  10.00 iters/s
+profile_traffic          [  67% ] 03/40 VUs    0m39.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  67% ] 032/060 VUs  0m39.9s/1m0s  20.00 iters/s
+
+running (0m40.9s), 047/130 VUs, 2001 complete and 0 interrupted iterations
+inference_traffic        [  68% ] 13/30 VUs    0m40.9s/1m0s  10.00 iters/s
+profile_traffic          [  68% ] 03/40 VUs    0m40.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  68% ] 031/060 VUs  0m40.9s/1m0s  20.00 iters/s
+
+running (0m41.9s), 048/130 VUs, 2050 complete and 0 interrupted iterations
+inference_traffic        [  70% ] 13/30 VUs    0m41.9s/1m0s  10.00 iters/s
+profile_traffic          [  70% ] 03/40 VUs    0m41.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  70% ] 032/060 VUs  0m41.9s/1m0s  20.00 iters/s
+
+running (0m42.9s), 047/130 VUs, 2101 complete and 0 interrupted iterations
+inference_traffic        [  72% ] 13/30 VUs    0m42.9s/1m0s  10.00 iters/s
+profile_traffic          [  72% ] 03/40 VUs    0m42.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  72% ] 031/060 VUs  0m42.9s/1m0s  20.00 iters/s
+
+running (0m43.9s), 048/130 VUs, 2150 complete and 0 interrupted iterations
+inference_traffic        [  73% ] 13/30 VUs    0m43.9s/1m0s  10.00 iters/s
+profile_traffic          [  73% ] 03/40 VUs    0m43.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  73% ] 032/060 VUs  0m43.9s/1m0s  20.00 iters/s
+
+running (0m44.9s), 048/130 VUs, 2200 complete and 0 interrupted iterations
+inference_traffic        [  75% ] 13/30 VUs    0m44.9s/1m0s  10.00 iters/s
+profile_traffic          [  75% ] 03/40 VUs    0m44.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  75% ] 032/060 VUs  0m44.9s/1m0s  20.00 iters/s
+
+running (0m45.9s), 048/130 VUs, 2250 complete and 0 interrupted iterations
+inference_traffic        [  77% ] 13/30 VUs    0m45.9s/1m0s  10.00 iters/s
+profile_traffic          [  77% ] 03/40 VUs    0m45.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  77% ] 032/060 VUs  0m45.9s/1m0s  20.00 iters/s
+
+running (0m46.9s), 047/130 VUs, 2301 complete and 0 interrupted iterations
+inference_traffic        [  78% ] 13/30 VUs    0m46.9s/1m0s  10.00 iters/s
+profile_traffic          [  78% ] 03/40 VUs    0m46.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  78% ] 031/060 VUs  0m46.9s/1m0s  20.00 iters/s
+
+running (0m47.9s), 048/130 VUs, 2350 complete and 0 interrupted iterations
+inference_traffic        [  80% ] 13/30 VUs    0m47.9s/1m0s  10.00 iters/s
+profile_traffic          [  80% ] 03/40 VUs    0m47.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  80% ] 032/060 VUs  0m47.9s/1m0s  20.00 iters/s
+
+running (0m48.9s), 047/130 VUs, 2401 complete and 0 interrupted iterations
+inference_traffic        [  82% ] 13/30 VUs    0m48.9s/1m0s  10.00 iters/s
+profile_traffic          [  82% ] 03/40 VUs    0m48.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  82% ] 031/060 VUs  0m48.9s/1m0s  20.00 iters/s
+
+running (0m49.9s), 047/130 VUs, 2451 complete and 0 interrupted iterations
+inference_traffic        [  83% ] 13/30 VUs    0m49.9s/1m0s  10.00 iters/s
+profile_traffic          [  83% ] 03/40 VUs    0m49.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  83% ] 031/060 VUs  0m49.9s/1m0s  20.00 iters/s
+
+running (0m50.9s), 046/130 VUs, 2502 complete and 0 interrupted iterations
+inference_traffic        [  85% ] 13/30 VUs    0m50.9s/1m0s  10.00 iters/s
+profile_traffic          [  85% ] 03/40 VUs    0m50.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  85% ] 030/060 VUs  0m50.9s/1m0s  20.00 iters/s
+
+running (0m51.9s), 048/130 VUs, 2550 complete and 0 interrupted iterations
+inference_traffic        [  87% ] 13/30 VUs    0m51.9s/1m0s  10.00 iters/s
+profile_traffic          [  87% ] 03/40 VUs    0m51.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  87% ] 032/060 VUs  0m51.9s/1m0s  20.00 iters/s
+
+running (0m52.9s), 047/130 VUs, 2601 complete and 0 interrupted iterations
+inference_traffic        [  88% ] 13/30 VUs    0m52.9s/1m0s  10.00 iters/s
+profile_traffic          [  88% ] 03/40 VUs    0m52.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  88% ] 031/060 VUs  0m52.9s/1m0s  20.00 iters/s
+
+running (0m53.9s), 047/130 VUs, 2651 complete and 0 interrupted iterations
+inference_traffic        [  90% ] 13/30 VUs    0m53.9s/1m0s  10.00 iters/s
+profile_traffic          [  90% ] 03/40 VUs    0m53.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  90% ] 031/060 VUs  0m53.9s/1m0s  20.00 iters/s
+
+running (0m54.9s), 048/130 VUs, 2700 complete and 0 interrupted iterations
+inference_traffic        [  92% ] 13/30 VUs    0m54.9s/1m0s  10.00 iters/s
+profile_traffic          [  92% ] 03/40 VUs    0m54.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  92% ] 032/060 VUs  0m54.9s/1m0s  20.00 iters/s
+
+running (0m55.9s), 047/130 VUs, 2751 complete and 0 interrupted iterations
+inference_traffic        [  93% ] 13/30 VUs    0m55.9s/1m0s  10.00 iters/s
+profile_traffic          [  93% ] 03/40 VUs    0m55.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  93% ] 031/060 VUs  0m55.9s/1m0s  20.00 iters/s
+
+running (0m56.9s), 048/130 VUs, 2800 complete and 0 interrupted iterations
+inference_traffic        [  95% ] 13/30 VUs    0m56.9s/1m0s  10.00 iters/s
+profile_traffic          [  95% ] 03/40 VUs    0m56.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  95% ] 032/060 VUs  0m56.9s/1m0s  20.00 iters/s
+
+running (0m57.9s), 047/130 VUs, 2851 complete and 0 interrupted iterations
+inference_traffic        [  97% ] 13/30 VUs    0m57.9s/1m0s  10.00 iters/s
+profile_traffic          [  97% ] 03/40 VUs    0m57.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  97% ] 031/060 VUs  0m57.9s/1m0s  20.00 iters/s
+
+running (0m58.9s), 048/130 VUs, 2900 complete and 0 interrupted iterations
+inference_traffic        [  98% ] 13/30 VUs    0m58.9s/1m0s  10.00 iters/s
+profile_traffic          [  98% ] 03/40 VUs    0m58.9s/1m0s  20.00 iters/s
+recommendation_traffic   [  98% ] 032/060 VUs  0m58.9s/1m0s  20.00 iters/s
+
+running (0m59.9s), 048/130 VUs, 2950 complete and 0 interrupted iterations
+inference_traffic        [ 100% ] 13/30 VUs    0m59.9s/1m0s  10.00 iters/s
+profile_traffic          [ 100% ] 03/40 VUs    0m59.9s/1m0s  20.00 iters/s
+recommendation_traffic   [ 100% ] 032/060 VUs  0m59.9s/1m0s  20.00 iters/s
+
+running (1m00.9s), 016/130 VUs, 2986 complete and 0 interrupted iterations
+inference_traffic      ↓ [ 100% ] 14/30 VUs    1m0s  10.00 iters/s
+profile_traffic        ✓ [ 100% ] 00/40 VUs    1m0s  20.00 iters/s
+recommendation_traffic ↓ [ 100% ] 031/060 VUs  1m0s  20.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    inference_latency
+    ✗ 'p(95)<=800' p(95)=1.32s
+
+    inference_timely
+    ✗ 'rate>=0.95' rate=0.00%
+
+    profile_latency
+    ✓ 'p(95)<=300' p(95)=179.22ms
+
+    profile_success
+    ✓ 'rate>=0.999' rate=100.00%
+
+    profile_timely
+    ✓ 'rate>=0.95' rate=100.00%
+
+    recommendation_latency
+    ✗ 'p(95)<=1200' p(95)=1.62s
+
+    recommendation_success
+    ✗ 'rate>=0.999' rate=95.41%
+
+    recommendation_timely
+    ✗ 'rate>=0.95' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 6004   97.501904/s
+    checks_succeeded...: 68.57% 4117 out of 6004
+    checks_failed......: 31.42% 1887 out of 6004
+
+    ✓ profile response is valid
+    ✓ profile completes within 300 ms
+    ✗ inference response is valid
+      ↳  94% — ✓ 570 / ✗ 31
+    ✗ inference completes within 800 ms
+      ↳  0% — ✓ 0 / ✗ 601
+    ✗ recommendation response is valid
+      ↳  95% — ✓ 1145 / ✗ 55
+    ✗ recommendation completes within 1200 ms
+      ↳  0% — ✓ 0 / ✗ 1200
+
+    CUSTOM
+    inference_latency..............: avg=1.31s    min=1.3s     med=1.31s    max=1.33s   p(90)=1.32s    p(95)=1.32s    p(99)=1.33s   
+    inference_success..............: 94.84%  570 out of 601
+    inference_timely...............: 0.00%   0 out of 601
+    profile_latency................: avg=166ms    min=150.85ms med=165.99ms max=181.7ms p(90)=177.86ms p(95)=179.22ms p(99)=180.62ms
+    profile_success................: 100.00% 1201 out of 1201
+    profile_timely.................: 100.00% 1201 out of 1201
+    recommendation_latency.........: avg=1.59s    min=1.45s    med=1.59s    max=1.64s   p(90)=1.61s    p(95)=1.62s    p(99)=1.62s   
+    recommendation_success.........: 95.41%  1145 out of 1200
+    recommendation_timely..........: 0.00%   0 out of 1200
+
+    HTTP
+    http_req_duration..............: avg=965.64ms min=1.04ms   med=1.31s    max=1.64s   p(90)=1.6s     p(95)=1.61s    p(99)=1.62s   
+      { expected_response:true }...: avg=952.14ms min=1.04ms   med=1.31s    max=1.64s   p(90)=1.6s     p(95)=1.61s    p(99)=1.62s   
+    http_req_failed................: 2.86%   86 out of 3003
+    http_reqs......................: 3003    48.767191/s
+
+    EXECUTION
+    dropped_iterations.............: 0       0/s
+    iteration_duration.............: avg=966.4ms  min=151.18ms med=1.31s    max=1.64s   p(90)=1.6s     p(95)=1.61s    p(99)=1.62s   
+    iterations.....................: 3002    48.750952/s
+    vus............................: 16      min=16           max=48 
+    vus_max........................: 130     min=130          max=130
+
+    NETWORK
+    data_received..................: 1.0 MB  17 kB/s
+    data_sent......................: 241 kB  3.9 kB/s
+
+
+
+
+running (1m01.6s), 000/130 VUs, 3002 complete and 0 interrupted iterations
+inference_traffic      ✓ [ 100% ] 00/30 VUs    1m0s  10.00 iters/s
+profile_traffic        ✓ [ 100% ] 00/40 VUs    1m0s  20.00 iters/s
+recommendation_traffic ✓ [ 100% ] 000/060 VUs  1m0s  20.00 iters/s
+time="2026-12-10T14:22:38Z" level=error msg="thresholds on metrics 'inference_latency, inference_timely, recommendation_latency, recommendation_success, recommendation_timely' have been crossed"
+Exit code: 99
